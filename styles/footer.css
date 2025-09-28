@@ -1,0 +1,32 @@
+footer{
+  background-color: lightgray;
+  height: 200px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  overflow: hidden;
+}
+.footer-logo{
+  margin-top: 50px;
+  margin-left: 100px;
+}
+.footer-menu{
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.gallery-footer, .contact-footer, .reservation-footer{
+  cursor: pointer;
+}
+@media (max-width: 768px){
+  .footer-logo{
+    margin-left: 20px;
+    margin-top: 75px;
+  }
+  footer{
+    justify-content: left;
+    gap: 50px;
+  }
+}

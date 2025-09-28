@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chata</title>
+  <link rel="stylesheet" href="styles/header.css">
+  <link rel="stylesheet" href="styles/gallery.css">
+  <link rel="stylesheet" href="styles/info.css">
+  <link rel="stylesheet" href="styles/adress.css">
+  <link rel="stylesheet" href="styles/hamburger-menu.css">
+  <link rel="stylesheet" href="styles/footer.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo-div">
+      <img class="logo" src="logo.svg" alt="">
+    </div>
+    <div class="menu-div">
+      <a class="gallery-header underline-animation display-for"><span>Galéria</span></a>
+      <a class="contact-header underline-animation display-for"><span>Kontakt</span></a>
+      <button class="reservation-header-button display"><span>Rezervácia</span></button>
+      <div class="hamburger" onclick="showMenu()">☰</div>
+    </div>
+  </header>
+  <div id="show-menu" class="show-menu">
+    <div id="close-menu" class="close-menu" onclick="closeMenu()"><span id="rotate" class="x-rotate" onclick="rotate()">×</span></div>
+    <a class="hbg-menu-text"><span>Galéria</span></a>
+    <a class="hbg-menu-text"><span>Kontakt</span></a>
+    <a class="hbg-menu-text"><span>Rezervácia ↗</span></a>
+  </div>
+
+  <div class="main-hero-div">
+    <div class="img-div">
+      <img class="main-hero-img" src="main-img.jpg" alt="">
+    </div>
+    <div class="hero-main-text">
+      <h1 class="main-heading-h1">Premenili sme sen na realitu</h1>
+      <p class="regular-text">Ponúkame krásnu chatu v ktorej môžete stráviť svoje dni.</p>
+      <div class="main-buttons">
+        <button class="reservation"><span>Rezervácia</span></button>
+        <button class="contact">Kontakt</button>
+      </div>
+    </div>
+  </div>
+  <div class="gallery">
+    <div class="gallery-text-div">
+      <h1>Naša galéria</h1>
+    </div>
+    <div class="main-gallery-container">
+      <div class="gallery-container display">
+        <div class="gallery-div">
+          <img class="gallery-imgs" src="gallery/gallery-img-1.jpg" style="width: 400px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-2.jpg" style="width: 400px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-3.jpg" style="width: 400px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-4.jpg" style="width: 400px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-5.jpg" style="width: 400px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-6.jpg" style="width: 400px;">
+
+          <img class="gallery-imgs" src="gallery/gallery-img-1.jpg" style="width: 400px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-2.jpg" style="width: 400px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-3.jpg" style="width: 400px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-4.jpg" style="width: 400px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-5.jpg" style="width: 400px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-6.jpg" style="width: 400px;">
+        </div>
+      </div>
+      <div class="gallery-container display">
+        <div class="gallery-div scroll-down">
+          <img class="gallery-imgs" src="gallery/gallery-img-1.jpg" alt="">
+          <img class="gallery-imgs" src="gallery/gallery-img-2.jpg" alt="">
+          <img class="gallery-imgs" src="gallery/gallery-img-3.jpg" alt="">
+          <img class="gallery-imgs" src="gallery/gallery-img-4.jpg" alt="">
+          <img class="gallery-imgs" src="gallery/gallery-img-5.jpg" alt="">
+          <img class="gallery-imgs" src="gallery/gallery-img-6.jpg" alt="">
+
+          <img class="gallery-imgs" src="gallery/gallery-img-1.jpg" alt="">
+          <img class="gallery-imgs" src="gallery/gallery-img-2.jpg" alt="">
+          <img class="gallery-imgs" src="gallery/gallery-img-3.jpg" alt="">
+          <img class="gallery-imgs" src="gallery/gallery-img-4.jpg" alt="">
+          <img class="gallery-imgs" src="gallery/gallery-img-5.jpg" alt="">
+          <img class="gallery-imgs" src="gallery/gallery-img-6.jpg" alt="">
+        </div>
+      </div>
+      <div class="gallery-container">
+        <div class="gallery-div">
+          <img class="gallery-imgs" src="gallery/gallery-img-1.jpg" style="width: 300px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-2.jpg" style="width: 300px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-3.jpg" style="width: 300px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-4.jpg" style="width: 300px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-5.jpg" style="width: 300px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-6.jpg" style="width: 300px;">
+
+          <img class="gallery-imgs" src="gallery/gallery-img-1.jpg" style="width: 300px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-2.jpg" style="width: 300px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-3.jpg" style="width: 300px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-4.jpg" style="width: 300px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-5.jpg" style="width: 300px;">
+          <img class="gallery-imgs" src="gallery/gallery-img-6.jpg" style="width: 300px;">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="info-container">
+    <div class="info-img">
+      <img class="img-next-contact" src="main-img.jpg" alt="">
+    </div>
+    <div class="contact-container">
+        <h1>Zanechajte nám správu</h1>
+        <p>Budeme veľmi radi, ak sa nás spýtate na otázky, ktoré máte pre nás</p>
+      <form>
+        <div class="info">
+          <input type="text" placeholder="Meno" name="name" required>
+          <input type="text" placeholder="Priezvisko" name="postname" required>
+        </div>
+        <div class="info">
+          <input type="text" placeholder="Telefónne číslo" name="number">
+          <input type="email" placeholder="email@email.sk" name="email" required>
+        </div>
+        <div class="info">
+          <textarea name="textarea" placeholder="Napíšte správu ..."></textarea>
+        </div>
+        <button class="reservation-header-button" style="margin-top: 20px;"><span>Poslať</span></button>
+      </form>
+    </div>
+  </div>
+  <div class="adress-container">
+    <div class="adress">
+      <div class="adress-h1">
+        <p>Adresa našej chaty</p>
+      </div>
+      <div class="adress-regular-text">
+        <p>Preskúmajte adresu našej chatky, ktorá sa nachádza v krásnej lokalite, kde je ticho a pokoj.</p>
+      </div>
+      <div>
+        <button class="adress-button reservation-header-button" style="margin-top: 15px;"><span>Adresa</span></button>
+      </div>
+      <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d81246.56534133783!2d17.0584!3d48.1486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476c8936d8b64a29%3A0x400f7d1c6971d60!2sBratislava!5e0!3m2!1ssk!2ssk!4v1697388293000"
+          width="100%"
+          height="500"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+      
+  </div>
+  
+  <footer>
+    <div class="footer-logo">
+      <img class="logo" src="logo.svg" alt="">
+    </div>
+    <div class="footer-menu">
+      <a class="gallery-footer">Galéria</a>
+      <a class="contact-footer">Kontakt</a>
+      <a class="reservation-footer">Rezervácia ↗</a>
+    </div>
+  </footer>
+<script>
+  function showMenu() {
+    document.getElementById("show-menu").classList.add("show");
+    document.getElementById("rotate").classList.remove("rotate");
+      }
+  function closeMenu() {
+    document.getElementById("show-menu").classList.remove("show");
+      }
+  function rotate() {
+    document.getElementById("rotate").classList.add("rotate");
+  }
+</script>
+</body>
+</html>
